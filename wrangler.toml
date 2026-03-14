@@ -1,4 +1,4 @@
-name = "tg-tiktok-bot"
+name = "telegram-tiktok-bot"
 main = "src/index.js"
 compatibility_date = "2023-03-12"
 usage_model = "bundled"
